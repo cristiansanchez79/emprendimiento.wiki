@@ -1,2 +1,3 @@
 ## Emprendimiento 
-Por:Cristian Dario Rojas Sanchez 
+Por: Cristian Dario Rojas Sanchez 
+Colegio: fe y alegria aures 
